@@ -1,0 +1,23 @@
+ATRAS MODEL EVALUATION REPORT
+========================================
+
+MODEL COMPARISON
+              Model  Accuracy  Precision   Recall  F1_Score
+Logistic Regression     0.815   0.833333 0.825688  0.829493
+      Decision Tree     0.775   0.801887 0.779817  0.790698
+      Random Forest     0.800   0.822430 0.807339  0.814815
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+   Not Ready       0.79      0.80      0.80        91
+       Ready       0.83      0.83      0.83       109
+
+    accuracy                           0.81       200
+   macro avg       0.81      0.81      0.81       200
+weighted avg       0.82      0.81      0.82       200
+
+
+CONFUSION MATRIX
+[[73 18]
+ [19 90]]
